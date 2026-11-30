@@ -1,4 +1,47 @@
 {
-  "Time": "2026-11-30T16:15:04.5912711Z",
-  "Players": []
+  "Time": "2026-11-30T16:15:14.05188Z",
+  "Players": [
+    {
+      "Name": "39.2k | vBombuR",
+      "Steam": "76561198995926998",
+      "Score": 9,
+      "Time": "00:28"
+    },
+    {
+      "Name": "6.1k | vidlak w donerze",
+      "Steam": "76561199045007775",
+      "Score": 10,
+      "Time": "04:54"
+    },
+    {
+      "Name": "5.5k | mk",
+      "Steam": "76561199530250621",
+      "Score": 45,
+      "Time": "??:??"
+    },
+    {
+      "Name": "3.8M | Testing Interstellar",
+      "Steam": "76561199180038097",
+      "Score": 4,
+      "Time": "01:55"
+    },
+    {
+      "Name": "10.0k | kaziu",
+      "Steam": "76561198315602541",
+      "Score": 48,
+      "Time": "??:??"
+    },
+    {
+      "Name": "1.1k | Fredzio",
+      "Steam": "76561198710497554",
+      "Score": 20,
+      "Time": "??:??"
+    },
+    {
+      "Name": "89.1k | rozkurwierzyciekobicie123",
+      "Steam": "76561198871823378",
+      "Score": 64,
+      "Time": "14:25"
+    }
+  ]
 }
