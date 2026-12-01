@@ -1,4 +1,47 @@
 {
-  "Time": "2026-12-01T20:13:02.6961711Z",
-  "Players": []
+  "Time": "2026-12-01T20:13:05.9812009Z",
+  "Players": [
+    {
+      "Name": "236.1k | iscoretheme",
+      "Steam": "76561198651499871",
+      "Score": 0,
+      "Time": "??:??"
+    },
+    {
+      "Name": "19.6k | chwilowka",
+      "Steam": "76561199799152318",
+      "Score": 8,
+      "Time": "02:38"
+    },
+    {
+      "Name": "406 | __proto__",
+      "Steam": "76561198598505898",
+      "Score": 27,
+      "Time": "??:??"
+    },
+    {
+      "Name": "1.9k | ︻デ 一",
+      "Steam": "76561199090765847",
+      "Score": 27,
+      "Time": "??:??"
+    },
+    {
+      "Name": "72.1k | paranoid primordial.dev",
+      "Steam": "76561198625343169",
+      "Score": 24,
+      "Time": "13:21"
+    },
+    {
+      "Name": "2.7k | dizzent",
+      "Steam": "76561199021855407",
+      "Score": 10,
+      "Time": "05:40"
+    },
+    {
+      "Name": "8.4k | ✪ vengeance",
+      "Steam": "76561199559883164",
+      "Score": 4,
+      "Time": "02:12"
+    }
+  ]
 }
