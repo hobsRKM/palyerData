@@ -1,4 +1,41 @@
 {
-  "Time": "2026-12-05T15:18:45.0195415Z",
-  "Players": []
+  "Time": "2026-12-05T15:18:55.5997103Z",
+  "Players": [
+    {
+      "Name": "0 | __proto__",
+      "Steam": "76561198596369094",
+      "Score": 0,
+      "Time": "??:??"
+    },
+    {
+      "Name": "223.7k | abc.",
+      "Steam": "76561199519823745",
+      "Score": 4,
+      "Time": "12:47"
+    },
+    {
+      "Name": "92.7k | CrayonMuncha",
+      "Steam": "76561199667049559",
+      "Score": 13,
+      "Time": "04:54"
+    },
+    {
+      "Name": "107.0k | mustafa name:)",
+      "Steam": "76561199887412980",
+      "Score": 23,
+      "Time": "??:??"
+    },
+    {
+      "Name": "25.1k | skeet crack",
+      "Steam": "76561199564232072",
+      "Score": 25,
+      "Time": "??:??"
+    },
+    {
+      "Name": "416.8k | \uD835\uDE47\uD835\uDE5A\uD835\uDE6D\uD835\uDE6A\uD835\uDE68// MasterPea",
+      "Steam": "76561198661692655",
+      "Score": 2,
+      "Time": "19:01"
+    }
+  ]
 }
