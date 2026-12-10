@@ -1,4 +1,47 @@
 {
-  "Time": "2026-12-10T18:12:30.2487882Z",
-  "Players": []
+  "Time": "2026-12-10T18:13:04.7269953Z",
+  "Players": [
+    {
+      "Name": "20.0k | DeepFreeze Flying",
+      "Steam": "76561198602181667",
+      "Score": 66,
+      "Time": "14:47"
+    },
+    {
+      "Name": "9.0k | Chris",
+      "Steam": "76561198633922104",
+      "Score": 54,
+      "Time": "??:??"
+    },
+    {
+      "Name": "24.8k | evil 300",
+      "Steam": "76561198618522706",
+      "Score": 41,
+      "Time": "17:18"
+    },
+    {
+      "Name": "8.3k | bubber",
+      "Steam": "76561199053195051",
+      "Score": 13,
+      "Time": "??:??"
+    },
+    {
+      "Name": "10.0k | DJ Mickiewicz",
+      "Steam": "76561198602415083",
+      "Score": 13,
+      "Time": "??:??"
+    },
+    {
+      "Name": "271 | GabenKraze [dylanhook]",
+      "Steam": "76561198604786210",
+      "Score": 0,
+      "Time": "??:??"
+    },
+    {
+      "Name": "421.8k | [OG] namespace Autowall",
+      "Steam": "76561198726977481",
+      "Score": 16,
+      "Time": "??:??"
+    }
+  ]
 }
